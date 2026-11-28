@@ -1,4 +1,4 @@
-# 📚 Biblioteca Maestra de Prompts · v4.0
+# 📚 Biblioteca Maestra de Prompts · v4.1
 
 **Autor:** Vittorio Adesso · *DSI · Copilot, IA y Automatización*
 
